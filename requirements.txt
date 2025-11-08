@@ -1,0 +1,6 @@
+numpy
+box2d
+arcade           # or pyglet/pygame; choose one
+pandas           # optional (analytics)
+matplotlib       # optional (plots)
+pytest           # tests

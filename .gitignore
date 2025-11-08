@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# IDEs / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated data
+*.npy
+*.npz
+*.csv
+*.png
+*.pdf
+*.zip
+outputs/
+checkpoints/
