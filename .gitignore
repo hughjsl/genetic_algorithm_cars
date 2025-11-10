@@ -16,7 +16,7 @@ venv/
 Thumbs.db
 
 # Generated data
-*.npy
+# *.npy
 *.npz
 *.csv
 *.png

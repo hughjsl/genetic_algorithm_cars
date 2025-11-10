@@ -73,8 +73,8 @@ def decode_morph_genes(g: np.ndarray):
     # 2) wheels + motor/torque
     rL = _clamp(float(g[13]), 0.45, 0.90)
     rR = _clamp(float(g[14]), 0.45, 0.90)
-    motor_scale = _clamp(float(g[15]), 6.0, 14.0)
-    torque_mul  = _clamp(float(g[16]), 0.5, 2.0)
+    motor_scale = _clamp(float(g[15]), 6.0, 30.0)
+    torque_mul  = _clamp(float(g[16]), 0.5, 2.4)
     idxL = int(round(_clamp(float(g[17]), 0, 5)))
     idxR = int(round(_clamp(float(g[18]), 0, 5)))
     if idxR == idxL: idxR = (idxL+3)%6  # force separation
